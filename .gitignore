@@ -1,0 +1,25 @@
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+
+# Source and generated data
+data/raw/
+data/processed/
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# dbt artifacts
+dbt/target/
+dbt/logs/
+dbt/profiles.yml
+
+# OS and notebook noise
+.DS_Store
+.ipynb_checkpoints/
